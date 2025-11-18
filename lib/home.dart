@@ -44,7 +44,7 @@ class _HomeState extends State<Home> {
                 children: List.generate(
                   8, 
                   (index) => Center(
-                    child: Text("${index+2}단"),
+                    child: Text("${dan[index]}단"),
                   )
                 )
               ),
