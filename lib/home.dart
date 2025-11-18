@@ -24,7 +24,8 @@ class _HomeState extends State<Home> {
   Widget build(BuildContext context) {
     return Scaffold(
       appBar: AppBar(
-        title: Text((selectedDan+2).toString()),
+        title: Text('$selectedDan단'),
+        centerTitle: true,
       ),
       body: Center(
         child: Column(
